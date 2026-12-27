@@ -2,8 +2,8 @@
 
 Firmware for the M-VAVE FM-1, built on [foma](https://github.com/konsumer/foma). For Markku's own use.
 
-0.5.2 has run on his FM-1 since 27 December 2026 (installed with M-Flasher). 0.6 is tested in the emulator only. A new version goes on the
-synth only after his clear yes.
+0.7.0 has run on his FM-1 since 27 December 2026, and he says it works well. Before that it ran 0.5.2 (installed with M-Flasher). 0.6 was
+never installed on its own. A new version goes on the synth only after his clear yes.
 
     ./fm1 dev      the emulator, on http://localhost:8000 (needs Docker)
     ./fm1 build    also checks and packs it for the chip. This does not touch the synth
@@ -157,6 +157,7 @@ They replace The Road, The Corridor and the old eight places. SELECT 0 The Stati
 
 ## The intro (0.7, 27 December). His wish: something fitting when it is switched on
 
+- On his synth since 27 December: works well, he says. Speed on the chip is still not measured
 - `src/intro.h`. Black, a lamp finds a red velvet curtain, VELVET FM and the way it wakes up in, and the curtain parts on the first view. 7.3 s
 - Any key, button, knob or MIDI note ends it at once, and counts as usual (`in.on`, loop). The chord is gone in a tenth of a second or two
 - The chord is `intro_block`, D minor nine in plain sines, after the room, before the effects. It takes no voice and stops for good when it is over

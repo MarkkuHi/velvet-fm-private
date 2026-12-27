@@ -4,5 +4,6 @@
   "kinds": ["synth"],
   "image": "docs/card.png",
   "color": "#D8324A",
-  "sounds": "none"
+  "sounds": "none",
+  "verify": "hub-bec04e15"
 }

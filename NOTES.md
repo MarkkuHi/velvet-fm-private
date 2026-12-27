@@ -174,7 +174,7 @@ They replace The Road, The Corridor and the old eight places. SELECT 0 The Stati
 - Why: 1.0 would have become FM-1_940 (sloopDX has it) and 1.3 FM-1_943 (Bytemania). The hub takes eight digits at most. No number on its list began with 9835 on
   27 December. Check again before sending in
 - The hub says that it resumes an interrupted update for identities of the form FM-1_9NN. If it does so for a long one is not known: test it
-- `fmhub.json` is the card's text. `verify` (the code from the hub's mail) is still to be added. `docs/card.png` is the intro, from the emulator
+- `fmhub.json` is the card's text. `verify` is the code the hub gave on 27 December, for this project. A new project may get its own. `docs/card.png` is the intro, from the emulator
 - `LICENSES/` has the two texts that LICENSING.md refers to
 - Still to do: a new public project with our own pictures and without this one's history, and the hub's tests on a real FM-1 with the very file
   of the release: from V15, from another firmware, away from Velvet to another firmware, the identity, and a cable pulled while it writes

@@ -38,8 +38,9 @@ If a block of sound takes more than 4.5 of its 5.8 ms, the firmware plays fewer 
 ## Before a first try on the synth
 
 1. `./fm1 build` must pass: the size (the limit is 567 KiB, 0.3 with films and the ten new places is reckoned to be about 470, not built for the chip yet), no floats, no address in the chip's ROM.
-2. Keep M-VAVE's V15 file at hand, and know the way back: m-bootloader (it is on his synth, tested 27 December). USB cable in with the synth off, hold REC about
-   five seconds while switching on, and M-Flasher finds it. OCT- at power-on is a rescue inside Velvet itself: it does not help if Velvet does not start.
+2. Keep M-VAVE's V15 file at hand, and know the way back: m-bootloader, which is on his synth. USB cable in with the synth off, hold REC about
+   five seconds while switching on, and M-Flasher finds it. Only that REC mode is tested (27 December). Going from Velvet back to V15 or
+   to 0.5.2 has NOT been tested. OCT- at power-on is a rescue inside Velvet itself: it does not help if Velvet does not start.
 
 ## The night (0.3)
 

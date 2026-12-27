@@ -106,13 +106,9 @@ def config():
   if c["platform"] == "mvave":  # M-VAVE's updater takes FM-1_8 and six digits: the version's major and minor
     c["product"] = f"FM-1_8{int(m[1]) % 1000:03d}{int(m[2]) % 1000:03d}"
   else:
-    # The Firmware Hub's scheme: our own front part, then the version: 0.7.1 is 0071, 1.12.0 is 1120
-    major, minor, patch = int(m[1]), int(m[2]), int((m[3] or ".0")[1:])
-    if major > 9 or minor > 99 or patch > 9:
-      raise BuildError('firmware.json: "version" goes up to 9.99.9 (the identity has one, two and one digits for it)')
-    if not re.fullmatch(r"FM-1_\d{4}", c.get("identity", "")):
-      raise BuildError('firmware.json: "identity" must be FM-1_ and four digits (four for the version are added; the hub takes eight at most)')
-    c["product"] = f"{c['identity']}{major}{minor:02d}{patch}"
+    c["product"] = c["identity"] + m[2][-1]  # FM-1_95 + the minor version's last digit
+    if not re.fullmatch(r"FM-1_\d{3}", c["product"]):
+      raise BuildError('firmware.json: "identity" must be FM-1_ and two digits (the third is your minor version)')
   c["file"] = re.sub(r"[^a-z0-9.-]+", "-", c["name"].lower()).strip("-") or "firmware"
   opts = c.get("options", {})
   bad = sorted(set(opts) - set(OPTIONS))

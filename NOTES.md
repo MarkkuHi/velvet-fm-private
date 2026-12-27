@@ -12,8 +12,8 @@ never installed on its own. A new version goes on the synth only after his clear
 
 The first FM-1, with the Puya P25Q80 flash chip (JEDEC 0x856014). `platform/hal/fm1_flash.h` accepts that one and the newer
 UC25HQ80 (0xB36014). The platform folder is foma's, unchanged. The update loader writes only the app area and never the boot head.
-Identity from 0.7.1: FM-1_9835 and four digits for the version, so 0.7.1 is FM-1_98350071 and 1.0.0 is FM-1_98351000. Up to 0.7.0 it
-was FM-1_94 and one digit (0.7.0 is FM-1_947). Never the same as BARRENS (FM-1_95).
+Identity: FM-1_55 and the minor version's last digit, so 0.7 is FM-1_557 and 1.0 will be FM-1_550. The first 0.7.0, the one on the synth, was
+FM-1_947. Never the same as BARRENS (FM-1_95).
 
 ## What is where
 
@@ -167,13 +167,13 @@ They replace The Road, The Corridor and the old eight places. SELECT 0 The Stati
 - Tested in the emulator: the intro to its end, ended by a key and by HOME, waking up in both ways, eight random runs with address and
   undefined-behaviour checks that begin at different moments of it. From 12 s on the sound is that of 0.6 but for the last few steps of the tail
 
-## Ready for The Firmware Hub (0.7.1, 27 December). Only in the private project, nothing sent in
+## Ready for The Firmware Hub (27 December). Sent in once with the first 0.7.0, not listed
 
-- 0.7.1 is 0.7.0 with a new identity (`config` in tools/build.py). No change in `src/` or `platform/`. Built for the emulator only, NOT for
-  the chip yet and not installed
-- Why: 1.0 would have become FM-1_940 (sloopDX has it) and 1.3 FM-1_943 (Bytemania). The hub takes eight digits at most. No number on its list began with 9835 on
-  27 December. Check again before sending in
-- The hub says that it resumes an interrupted update for identities of the form FM-1_9NN. If it does so for a long one is not known: test it
+- The hub refused FM-1_947: 940-949 belong to Bytemania. FM-1_557 was free in its own check on 27 December
+- `velvet-fm-0.7.0-id557.fwsc` is NOT a new build. It is the released 0.7.0 file with two characters changed (947 became 557, the app at 0x1a5bb
+  and the package's marker) and the checksums made again with tools/fm1pkg_make.py. Changed back it is the released file bit for bit.
+  sha256 a873f09d84f69da9adf4be4cd81d07827ce08d598a9bb501f77fbac071d49167. Not installed on a synth yet
+- A build from this source gets the same identity (firmware.json)
 - `fmhub.json` is the card's text. `verify` is the code the hub gave on 27 December, for this project. A new project may get its own. `docs/card.png` is the intro, from the emulator
 - `LICENSES/` has the two texts that LICENSING.md refers to
 - Still to do: a new public project with our own pictures and without this one's history, and the hub's tests on a real FM-1 with the very file

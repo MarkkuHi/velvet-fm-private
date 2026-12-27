@@ -2,7 +2,7 @@
 
 An unofficial firmware for the M-VAVE FM-1: a dark FM synth and an ambient machine in one.
 
-Current version: **0.7.1**
+Current version: **0.7.0**
 
 ## About
 
@@ -55,7 +55,7 @@ Velvet FM also responds to MIDI. In AMBIENT, aftertouch or the mod wheel makes t
 Velvet FM is made for the first FM-1, with the Puya flash chip (0x856014). It has not been tried on any other version.
 
 1. Back up your FM-1 and keep the original M-VAVE firmware at hand.
-2. Download `velvet-fm-0.7.1.fwsc` from **Releases**.
+2. Download `velvet-fm-0.7.0.fwsc` from **Releases**.
 3. Connect the FM-1 directly to the computer with a USB data cable and close other programs that use MIDI.
 4. Open M-Flasher, choose the file and review the plan. The boot area (00-03) must not be included.
 5. Do not touch the cable or the synth until it has finished.

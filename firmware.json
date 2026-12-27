@@ -1,7 +1,7 @@
 {
     "name": "VELVET FM",
-    "version": "0.7.0",
-    "identity": "FM-1_94",
+    "version": "0.7.1",
+    "identity": "FM-1_98358",
     "options": {
         "usb_audio": false,
         "trs_midi": true,

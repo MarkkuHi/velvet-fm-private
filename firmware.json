@@ -1,0 +1,11 @@
+{
+    "name": "VELVET FM",
+    "version": "0.7.0",
+    "identity": "FM-1_94",
+    "options": {
+        "usb_audio": false,
+        "trs_midi": true,
+        "midi_clock": false,
+        "bluetooth": false
+    }
+}

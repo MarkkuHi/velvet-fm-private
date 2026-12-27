@@ -110,8 +110,8 @@ def config():
     major, minor, patch = int(m[1]), int(m[2]), int((m[3] or ".0")[1:])
     if major > 9 or minor > 99 or patch > 9:
       raise BuildError('firmware.json: "version" goes up to 9.99.9 (the identity has one, two and one digits for it)')
-    if not re.fullmatch(r"FM-1_\d{5}", c.get("identity", "")):
-      raise BuildError('firmware.json: "identity" must be FM-1_ and five digits (four for the version are added)')
+    if not re.fullmatch(r"FM-1_\d{4}", c.get("identity", "")):
+      raise BuildError('firmware.json: "identity" must be FM-1_ and four digits (four for the version are added; the hub takes eight at most)')
     c["product"] = f"{c['identity']}{major}{minor:02d}{patch}"
   c["file"] = re.sub(r"[^a-z0-9.-]+", "-", c["name"].lower()).strip("-") or "firmware"
   opts = c.get("options", {})

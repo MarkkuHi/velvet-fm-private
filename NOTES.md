@@ -12,7 +12,7 @@ never installed on its own. A new version goes on the synth only after his clear
 
 The first FM-1, with the Puya P25Q80 flash chip (JEDEC 0x856014). `platform/hal/fm1_flash.h` accepts that one and the newer
 UC25HQ80 (0xB36014). The platform folder is foma's, unchanged. The update loader writes only the app area and never the boot head.
-Identity from 0.7.1: FM-1_98358 and four digits for the version, so 0.7.1 is FM-1_983580071 and 1.0.0 is FM-1_983581000. Up to 0.7.0 it
+Identity from 0.7.1: FM-1_9835 and four digits for the version, so 0.7.1 is FM-1_98350071 and 1.0.0 is FM-1_98351000. Up to 0.7.0 it
 was FM-1_94 and one digit (0.7.0 is FM-1_947). Never the same as BARRENS (FM-1_95).
 
 ## What is where
@@ -171,7 +171,7 @@ They replace The Road, The Corridor and the old eight places. SELECT 0 The Stati
 
 - 0.7.1 is 0.7.0 with a new identity (`config` in tools/build.py). No change in `src/` or `platform/`. Built for the emulator only, NOT for
   the chip yet and not installed
-- Why: 1.0 would have become FM-1_940 (sloopDX has it) and 1.3 FM-1_943 (Bytemania). No number on the hub's list began with 98358 on
+- Why: 1.0 would have become FM-1_940 (sloopDX has it) and 1.3 FM-1_943 (Bytemania). The hub takes eight digits at most. No number on its list began with 9835 on
   27 December. Check again before sending in
 - The hub says that it resumes an interrupted update for identities of the form FM-1_9NN. If it does so for a long one is not known: test it
 - `fmhub.json` is the card's text. `verify` (the code from the hub's mail) is still to be added. `docs/card.png` is the intro, from the emulator

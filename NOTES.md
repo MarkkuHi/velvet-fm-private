@@ -178,3 +178,5 @@ They replace The Road, The Corridor and the old eight places. SELECT 0 The Stati
 - `LICENSES/` has the two texts that LICENSING.md refers to
 - Still to do: a new public project with our own pictures and without this one's history, and the hub's tests on a real FM-1 with the very file
   of the release: from V15, from another firmware, away from Velvet to another firmware, the identity, and a cable pulled while it writes
+- `docs/emu` is the emulator as a web page (GitHub Pages: branch main, folder /docs), without Install and Rescue. `python3 tools/emu.py` makes it
+  again: run it after every change to the firmware. Markku chose on 28 December to put it up with the film scenes in it

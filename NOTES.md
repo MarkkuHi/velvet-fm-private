@@ -174,7 +174,7 @@ They replace The Road, The Corridor and the old eight places. SELECT 0 The Stati
   and the package's marker) and the checksums made again with tools/fm1pkg_make.py. Changed back it is the released file bit for bit.
   sha256 a873f09d84f69da9adf4be4cd81d07827ce08d598a9bb501f77fbac071d49167. Not installed on a synth yet
 - A build from this source gets the same identity (firmware.json)
-- `fmhub.json` is the card's text. `verify` is the code the hub gave on 27 December, for this project. A new project may get its own. `docs/card.png` is the intro, from the emulator
+- `fmhub.json` is the card's text. `verify` is the code the hub gave on 27 December, for this project. A new project may get its own. `docs/card.png` is Red Room, from the emulator (his choice, 28 December). The hub reads both from main every three hours, no release needed
 - `LICENSES/` has the two texts that LICENSING.md refers to
 - Still to do: a new public project with our own pictures and without this one's history, and the hub's tests on a real FM-1 with the very file
   of the release: from V15, from another firmware, away from Velvet to another firmware, the identity, and a cable pulled while it writes

@@ -1,5 +1,5 @@
 {
-  "what": "A dark FM synth and an ambient machine in one. SYNTH: one key, one note, 21 six-operator sounds. AMBIENT: one key lights a chord that grows, swells and answers you. Every view on the screen has its own living background sound. Hold HOME to switch.",
+  "what": "A homage to David Lynch and Angelo Badalamenti: a dark FM synth and an ambient machine in one. SYNTH: one key, one note. AMBIENT: one key lights a chord that grows, swells and answers you. 21 sounds and 21 animated scenes, each with its own background sound. Hold HOME to switch.",
   "author": "Markku Hildén",
   "kinds": ["synth"],
   "play": "https://markkuhi.github.io/velvet-fm-private/emu/",

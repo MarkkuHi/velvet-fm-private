@@ -1,6 +1,6 @@
 # Velvet FM
 
-Firmware for the M-VAVE FM-1, built on [foma](https://github.com/konsumer/foma). For Markku's own use.
+Firmware for the M-VAVE FM-1, built on [foma](https://github.com/konsumer/foma). For MCH's own use.
 
 0.7.0 has run on his FM-1 since 27 December 2026, and he says it works well. Before that it ran 0.5.2 (installed with M-Flasher). 0.6 was
 never installed on its own. A new version goes on the synth only after his clear yes.
@@ -179,4 +179,4 @@ They replace The Road, The Corridor and the old eight places. SELECT 0 The Stati
 - Still to do: a new public project with our own pictures and without this one's history, and the hub's tests on a real FM-1 with the very file
   of the release: from V15, from another firmware, away from Velvet to another firmware, the identity, and a cable pulled while it writes
 - `docs/emu` is the emulator as a web page (GitHub Pages: branch main, folder /docs), without Install and Rescue. `python3 tools/emu.py` makes it
-  again: run it after every change to the firmware. Markku chose on 28 December to put it up with the film scenes in it
+  again: run it after every change to the firmware. MCH chose on 28 December to put it up with the film scenes in it
